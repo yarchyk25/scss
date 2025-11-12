@@ -1,0 +1,55 @@
+
+$main-color: #3498db;
+$text-color: #333333;
+$heading-font-size: 2rem;
+
+@mixin rounded-corners($radius) {
+  border-radius: $radius;
+}
+
+body {
+  background-color: $main-color;
+  color: $text-color;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    li a {
+      color: $text-color;
+      text-decoration: none;
+      padding: 5px 10px;
+      @include rounded-corners(5px);
+    }
+  }
+}
+
+h1 {
+  font-size: $heading-font-size;
+}
+
+.btn {
+  background-color: $text-color;
+  color: $main-color;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  @include rounded-corners(5px);
+
+  &:hover {
+    background-color: $text-color;
+;
+  }
+}
